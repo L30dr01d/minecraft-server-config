@@ -104,3 +104,8 @@ processing-threads=all
 The issues was found that some chunks are stored in an old way that ForceBlend does not work with. They do not include xPos and zPos at root level.
 `Edit -> Optimize world` with tick erase cache.
 
+## Pacify bees
+
+```
+/execute as @e[type=minecraft:bee,distance=..50] run data modify entity @s anger_end_time set value 0L
+```
